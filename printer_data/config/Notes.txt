@@ -1,3 +1,5 @@
+Just some notes for reference because I will forget what I've done :)
+
 Initial build done using the following for reference
 
 https://github.com/Rappetor/Sovol-SV08-Mainline
@@ -11,5 +13,5 @@ Will be trying armbian next as the CBI OS image used by rappetor is quite old an
 03.12.26 - Stumbled across shake and tune, so have added it to the current build. Has a problem with the belts diagnostics though, getting mcu timeout issues.
            Might be because I had to replace tool head board, so no hot glue on usb at present. But still tyring to figure it out. 
 
-03.12.26 - Hmm also come across https://www.youtube.com/watch?v=dl1MGiZwhB0 Optimize Klipper for Speed: Calculation and Configuration Tips from Minimal 3DP channel.
-           Going to give that a go to.
+03.12.26 - Hmm also come across hhttps://www.youtube.com/watch?v=8d49_QUmP9k - Optimize Klipper for Speed: Using Klipper Auto Speed from Minimal 3DP channel.
+           Going to give that a go to. (Better break out the hotglue gun).
