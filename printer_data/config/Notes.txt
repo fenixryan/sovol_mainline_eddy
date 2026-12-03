@@ -16,3 +16,5 @@ Will be trying armbian next as the CBI OS image used by rappetor is quite old an
 
 03.12.26 - Hmm also come across hhttps://www.youtube.com/watch?v=8d49_QUmP9k - Optimize Klipper for Speed: Using Klipper Auto Speed from Minimal 3DP channel.
            Going to give that a go to. (Better break out the hotglue gun).
+
+03.12.26 -  Still trying to get shake and tune to work and come across another mainline repor https://github.com/agoliveira/sv08-mainline-eddy 
