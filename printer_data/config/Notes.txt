@@ -1,0 +1,15 @@
+Initial build done using the following for reference
+
+https://github.com/Rappetor/Sovol-SV08-Mainline
+
+Then I used the following as I have a SOVOL Eddy Probe. This was the only info I could find to help me at the time as everyone is on about the BTT Eddy
+https://github.com/asnajder/sv08-config/tree/main
+Note: there is a bit of AI fo in there as I basically copied it over as is and had some issues. Not the chaps fault but mine because my machine is stock.
+
+Will be trying armbian next as the CBI OS image used by rappetor is quite old and needs a bit of nudging to update. But aat the moment it works.
+
+03.12.26 - Stumbled across shake and tune, so have added it to the current build. Has a problem with the belts diagnostics though, getting mcu timeout issues.
+           Might be because I had to replace tool head board, so no hot glue on usb at present. But still tyring to figure it out. 
+
+03.12.26 - Hmm also come across https://www.youtube.com/watch?v=dl1MGiZwhB0 Optimize Klipper for Speed: Calculation and Configuration Tips from Minimal 3DP channel.
+           Going to give that a go to.
