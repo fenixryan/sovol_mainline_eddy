@@ -18,3 +18,5 @@ Will be trying armbian next as the CBI OS image used by rappetor is quite old an
            Going to give that a go to. (Better break out the hotglue gun).
 
 03.12.26 -  Still trying to get shake and tune to work and come across another mainline repor https://github.com/agoliveira/sv08-mainline-eddy 
+
+08.12.26 - Installed mobileraker companion via kiah 
